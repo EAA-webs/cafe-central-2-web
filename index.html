@@ -1,0 +1,183 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- SEO -->
+    <title>CAFÉ CENTRAL | Café y repostería artesanal</title>
+    <meta name="description" content="Descubre CAFÉ CENTRAL: café de calidad, desayunos y repostería artesanal en un espacio acogedor.">
+    <meta name="robots" content="index, follow">
+
+    <meta property="og:title" content="CAFÉ CENTRAL | Café artesanal">
+    <meta property="og:description" content="Pequeños momentos, grandes sabores.">
+    <meta property="og:type" content="website">
+
+    <link rel="stylesheet" href="estilos.css">
+    <script src="script.js" defer></script>
+</head>
+
+<body>
+
+    <a class="salto" href="#contenido">Saltar al contenido</a>
+
+    <header class="cabecera">
+        <a href="#inicio" class="logo">CAFÉ CENTRAL<span>.</span></a>
+
+        <button
+            class="boton-menu"
+            id="boton-menu"
+            aria-label="Abrir menú"
+            aria-expanded="false"
+            aria-controls="navegacion">
+            ☰
+        </button>
+
+        <nav id="navegacion" aria-label="Menú principal">
+            <ul>
+                <li><a href="#historia">Nuestra historia</a></li>
+                <li><a href="#carta">La carta</a></li>
+                <li><a href="#espacio">El espacio</a></li>
+                <li><a href="#contacto">Contacto</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main id="contenido">
+
+        <!-- PORTADA -->
+        <section class="hero" id="inicio">
+
+            <div class="hero-imagen">
+            <img
+             src="portada-cafe.jpg"
+              alt="Café recién preparado acompañado de croissants y repostería artesanal">
+            </div>
+
+            <div class="hero-contenido">
+                <p class="etiqueta">CAFÉ · CALMA · ARTESANÍA</p>
+
+                <h1>El placer de disfrutar las pequeñas cosas.</h1>
+
+                <p>
+                    Café preparado con cariño, repostería artesanal
+                    y un espacio donde siempre apetece quedarse.
+                </p>
+
+                <a href="#carta" class="boton">
+                    Descubre nuestra carta
+                </a>
+            </div>
+
+        </section>
+
+        <!-- HISTORIA -->
+        <section class="seccion historia" id="historia">
+            <p class="etiqueta">NUESTRA ESENCIA</p>
+            <h2>Un lugar para disfrutar sin prisas.</h2>
+
+            <p>
+                CAFÉ CENTRAL nace de una idea sencilla:
+                recuperar el placer de tomar un buen café,
+                compartir una conversación y disfrutar
+                de los pequeños momentos del día.
+            </p>
+        </section>
+
+        <!-- CARTA -->
+        <section class="seccion carta" id="carta">
+            <p class="etiqueta">HECHO PARA DISFRUTAR</p>
+            <h2>Nuestra selección</h2>
+
+            <div class="productos">
+
+                <article class="producto">
+                    <div class="producto-icono" aria-hidden="true">☕</div>
+                    <h3>Café artesanal</h3>
+                    <p>Café aromático preparado al momento.</p>
+                    <span>Desde 1,80 €</span>
+                </article>
+
+                <article class="producto">
+                    <div class="producto-icono" aria-hidden="true">🥐</div>
+                    <h3>Repostería</h3>
+                    <p>Croissants y dulces para acompañar tu café.</p>
+                    <span>Desde 2,20 €</span>
+                </article>
+
+                <article class="producto">
+                    <div class="producto-icono" aria-hidden="true">🍰</div>
+                    <h3>Tartas caseras</h3>
+                    <p>Un capricho dulce para cualquier momento.</p>
+                    <span>Desde 3,50 €</span>
+                </article>
+
+            </div>
+        </section>
+
+        <!-- ESPACIO -->
+        <section class="seccion espacio" id="espacio">
+            <p class="etiqueta">NUESTRO RINCÓN</p>
+            <h2>Un ambiente acogedor.</h2>
+            <p>
+                Materiales naturales, detalles sencillos
+                y un ambiente pensado para desconectar.
+            </p>
+        </section>
+
+        <!-- OPINIONES DE EJEMPLO -->
+        <section class="seccion opiniones">
+            <p class="etiqueta">LO QUE NOS GUSTARÍA TRANSMITIR</p>
+            <h2>Una experiencia para recordar.</h2>
+
+            <article class="opinion">
+                <p>
+                    "Un lugar tranquilo para disfrutar de un buen
+                    desayuno y desconectar un rato."
+                </p>
+                <p><strong>Ejemplo de opinión ficticia</strong></p>
+            </article>
+        </section>
+
+        <!-- CONTACTO -->
+        <section class="seccion contacto" id="contacto">
+            <p class="etiqueta">NOS ENCANTARÁ CONOCERTE</p>
+            <h2>Ven a visitarnos.</h2>
+
+            <p>Escríbenos tu consulta mediante este formulario de demostración.</p>
+
+            <form id="formulario">
+                <div class="campo">
+                    <label for="nombre">Nombre</label>
+                    <input type="text" id="nombre" required autocomplete="name">
+                </div>
+
+                <div class="campo">
+                    <label for="email">Correo electrónico</label>
+                    <input type="email" id="email" required autocomplete="email">
+                </div>
+
+                <div class="campo">
+                    <label for="mensaje">Mensaje</label>
+                    <textarea id="mensaje" rows="5" required></textarea>
+                </div>
+
+                <button class="boton" type="submit">
+                    Preparar mensaje
+                </button>
+
+                <p id="respuesta" role="status" aria-live="polite"></p>
+            </form>
+        </section>
+
+    </main>
+
+    <footer class="pie">
+        <p>CAFÉ CENTRAL · Café y repostería artesanal</p>
+        <p>© <span id="anio"></span> CAFÉ CENTRAL</p>
+        <a href="#inicio">Volver arriba ↑</a>
+    </footer>
+
+</body>
+</html>
